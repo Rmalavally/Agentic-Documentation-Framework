@@ -8,6 +8,8 @@ Van Gogh is an experimental multi-agent documentation framework designed to expl
 
 Rather than relying on a single AI assistant to generate and evaluate its own content, the framework distributes responsibilities across specialized agents, incorporating independent review, iterative critique, and refinement.
 
+![documentation framework](images/vgogh.png)
+
 ## Objectives
 
 - Automate technical content development through multi-agent collaboration.

@@ -40,6 +40,17 @@ The framework was designed and implemented using:
 - fswatch for file-based event monitoring
 - Markdown for agent outputs and audit trails
 
+## Repository Structure
+
+The repository contains the following resources:
+
+- [`van_gogh_metaphor/`](./van_gogh_metaphor/) — Multi-agent framework implementation and supporting resources.
+- [`images/`](./images/) — Architecture diagrams and visual resources.
+- [`README.md`](./README.md) — Project overview, architecture, evaluation methodology, and validation results.
+
+Explore the [Van Gogh implementation](./van_gogh_metaphor/) for additional details on the multi-agent framework.
+
+
 ## Evaluation Methodology
 
 The framework incorporates iterative evaluation against defined content and editorial requirements, including:
